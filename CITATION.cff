@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "Se você usar este código ou estes resultados, por favor cite como abaixo."
+title: "Análise de custo-benefício da redução de velocidade no Eixão (DF-002)"
+abstract: "Análise de custo-benefício da redução do limite de velocidade no Eixão (DF-002, Brasília) de 80 para 60 km/h, com simulação de Monte Carlo, Modelo de Potência de Nilsson e valor estatístico da vida de equilíbrio (VEV*)."
+type: software
+authors:
+  - family-names: Barbosa
+    given-names: Henrique
+    affiliation: "Universidade de Brasília (UnB)"
+    orcid: "https://orcid.org/0009-0000-8564-3408"
+date-released: 2026-12-18
+version: "1.0"
+license: MIT
+repository-code: "https://github.com/Serranegra/eixao-acb"
+keywords:
+  - análise de custo-benefício
+  - valor estatístico da vida
+  - segurança viária
+  - Monte Carlo
+  - Brasília

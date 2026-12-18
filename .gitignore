@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+# Saídas geradas (remova estas linhas se quiser versionar os resultados)
+results/*/*
+!results/*/.gitkeep
