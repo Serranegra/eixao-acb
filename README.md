@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/logo.png" width="140" alt="Placa de velocidade: 80 riscado, 60">
+  <img src="docs/eixao_icone.png" width="140" alt="Placa de velocidade: 80 riscado, 60">
 </p>
 
 <h1 align="center">Eixão a 60 km/h: vale a pena?</h1>
