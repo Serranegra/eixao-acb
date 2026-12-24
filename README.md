@@ -171,11 +171,11 @@ Todos os parâmetros do modelo e suas faixas de incerteza ficam em `src/config.p
 
 ## Como citar
 
-> BARBOSA, Henrique. *Análise de custo-benefício da redução de velocidade no Eixão (DF-002)*. 2026. Código disponível em: [https://github.com/Serranegra</eixao-acb>.](<https://github.com/%3CSerranegra>)
+> BARBOSA, Henrique. *Análise de custo-benefício da redução de velocidade no Eixão (DF-002)*. 2026. Código disponível em: [https://github.com/Serranegra</eixao-acb>.](<https://github.com/Serranegra>)
 
-## [Licença](<https://github.com/%3CSerranegra>)
+## [Licença](<https://github.com/Serranegra>)
 
-[Código sob licença ](<https://github.com/%3CSerranegra>)[MIT](LICENSE).
+[Código sob licença ](<https://github.com/Serranegra>)[MIT](LICENSE).
 
 ## Contato
 
